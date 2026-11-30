@@ -84,7 +84,13 @@ async function readBoundedBody(request: Request) {
   } finally {
     reader.releaseLock();
   }
-  return new Blob(chunks);
+  const body = new Uint8Array(size);
+  let offset = 0;
+  for (const chunk of chunks) {
+    body.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
+  return new Blob([body.buffer]);
 }
 
 function parseHistory(value: FormDataEntryValue | null): ChatTurn[] {

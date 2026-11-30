@@ -422,10 +422,10 @@ export function WrcanHelper() {
                   <p className="whitespace-pre-wrap break-words">{message.content}</p>
                   {message.role === "assistant" && !message.isError && message.id !== "welcome" ? (
                     <VoiceNotePlayer
-                      audioBase64={message.audioBase64}
-                      mimeType={message.audioMimeType}
+                      audioBase64={message.audioBase64 ?? null}
+                      mimeType={message.audioMimeType ?? null}
                       text={message.content}
-                      language={message.language}
+                      {...(message.language ? { language: message.language } : {})}
                       autoPlay={autoPlayMessageId === message.id}
                       onAutoPlayConsumed={() => setAutoPlayMessageId((current) => current === message.id ? null : current)}
                     />

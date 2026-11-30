@@ -76,7 +76,7 @@ export function Shell({
                     key={to}
                     to={to}
                     aria-label={label}
-                    className={`flex min-h-11 w-[4.25rem] flex-none flex-col items-center justify-center gap-1 rounded-md px-1 py-1 transition-colors ${
+                    className={`flex min-h-12 w-[4.25rem] flex-none flex-col items-center justify-center gap-1 rounded-md px-1 py-1 transition-colors ${
                       active
                         ? bioTheme ? "text-bio-gold" : "text-primary"
                         : bioTheme ? "text-bio-muted hover:text-bio-copy" : "text-muted-foreground hover:text-foreground"

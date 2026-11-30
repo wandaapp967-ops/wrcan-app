@@ -18,6 +18,7 @@ import { BootScreen } from "@/components/BootScreen";
 import { InstallPrompt } from "@/components/InstallPrompt";
 import { NotificationBalloons } from "@/components/NotificationBalloons";
 import { WrcanHelper } from "@/components/WrcanHelper";
+import { AccessibilityToolbar } from "@/components/AccessibilityToolbar";
 
 
 function NotFoundComponent() {
@@ -146,6 +147,7 @@ function RootComponent() {
           <InstallPrompt />
           <NotificationBalloons />
           <WrcanHelper />
+          <AccessibilityToolbar />
           <Toaster position="top-center" richColors />
         </PresenceProvider>
       </AuthProvider>

@@ -207,6 +207,16 @@ function BioClockPage() {
       const { error } = await supabase.from("clock_logs").insert(insert);
       if (error) throw error;
       await queryClient.invalidateQueries({ queryKey: clockLogsKey(user.id) });
+      const timeLabel = new Intl.DateTimeFormat("en-ZA", { timeStyle: "short" }).format(new Date(clockedAt));
+      const actionLabel = nextClockType === "IN" ? "in" : "out";
+      if (typeof navigator !== "undefined") navigator.vibrate?.([200, 100, 200]);
+      if (typeof window !== "undefined" && "speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+        const status = nextClockType === "IN" ? " GPS captured; venue verification is not configured." : "";
+        window.speechSynthesis.speak(
+          new SpeechSynthesisUtterance(`Clock ${actionLabel} confirmed for ${workerName} at ${timeLabel}.${status}`),
+        );
+      }
       toast.success(nextClockType === "IN" ? "Clock-in recorded with GPS." : "Clock-out recorded with GPS.");
     } catch (error) {
       toast.error(error instanceof Error ? error.message : "Your clock event could not be saved.");

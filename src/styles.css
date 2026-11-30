@@ -230,3 +230,80 @@
   color: var(--destructive-foreground);
   box-shadow: 0 8px 24px -6px color-mix(in oklab, var(--destructive) 70%, transparent);
 }
+
+html.large-text {
+  font-size: 125%;
+}
+
+html.large-text button,
+html.large-text [role="button"] {
+  min-height: 3rem;
+  padding-block: 0.75rem;
+}
+
+button,
+[role="button"] {
+  min-height: 3rem;
+  min-width: 3rem;
+}
+
+html.high-contrast {
+  --background: oklch(0 0 0);
+  --foreground: oklch(1 0 0);
+  --card: oklch(0 0 0);
+  --card-foreground: oklch(1 0 0);
+  --popover: oklch(0 0 0);
+  --popover-foreground: oklch(1 0 0);
+  --primary: oklch(0.96 0.19 105);
+  --primary-foreground: oklch(0 0 0);
+  --secondary: oklch(0.16 0 0);
+  --secondary-foreground: oklch(1 0 0);
+  --muted: oklch(0.16 0 0);
+  --muted-foreground: oklch(0.94 0 0);
+  --accent: oklch(0.2 0.04 105);
+  --accent-foreground: oklch(1 0 0);
+  --border: oklch(1 0 0);
+  --input: oklch(0.82 0 0);
+  --ring: oklch(0.96 0.19 105);
+  --bio-sapphire: oklch(0.96 0.19 105);
+  --bio-gold: oklch(0.96 0.19 105);
+  --bio-slate: oklch(0 0 0);
+  --bio-slate-raised: oklch(0.08 0 0);
+  --bio-copy: oklch(1 0 0);
+  --bio-muted: oklch(0.94 0 0);
+  --bio-sapphire-foreground: oklch(0 0 0);
+  --bio-gold-foreground: oklch(0 0 0);
+}
+
+html.high-contrast,
+html.high-contrast body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+html.high-contrast .gold-pattern,
+html.high-contrast .glass-plate,
+html.high-contrast .rose-plate {
+  background-image: none;
+  background-color: var(--card);
+  color: var(--foreground);
+  border-color: var(--border);
+  box-shadow: none;
+}
+
+html.high-contrast .rose-metal {
+  background-image: none;
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  box-shadow: none;
+}
+
+html.high-contrast .rose-text {
+  background: none;
+  color: var(--primary);
+  -webkit-text-fill-color: currentColor;
+}
+
+html.high-contrast .text-muted-foreground {
+  color: var(--muted-foreground);
+}

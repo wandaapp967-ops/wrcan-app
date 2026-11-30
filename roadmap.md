@@ -2,6 +2,8 @@
 - [x] Add a shareable online video classroom for students.
 - [x] Link the new page from the home screen and verify it.
 - [x] Enhance Live Studio with radio, teleprompter, vlogger and producer training desks.
-- [ ] Complete GPS-only Bio-Clock check-ins with a live ledger and navigation entry.
-- [ ] Resolve the reported WRCAN Helper preview errors, if still present.
-- [ ] Resolve three visibility findings after the requested privacy choices.
+- [ ] Fix and verify the WRCAN Helper errors and GPS-only Bio-Clock flow.
+- [ ] Add persistent, keyboard-accessible app-wide accessibility preferences and speech tools.
+- [ ] Add clock confirmation vibration and speech where the current attendance screen supports it.
+- [ ] Apply confirmed certificate and profile privacy choices; retain Talent access for all signed-in members.
+- [ ] Resolve and verify the three reported security findings without widening access beyond those choices.
