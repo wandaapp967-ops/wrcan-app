@@ -7,4 +7,4 @@
 - [ ] Add clock confirmation vibration and speech where the current attendance screen supports it.
 - [ ] Apply confirmed certificate and profile privacy choices; retain Talent access for all signed-in members.
 - [ ] Resolve and verify the three reported security findings without widening access beyond those choices.
-- [ ] Connect Radio Presenter Desk to an authorized live-streaming channel and validate viewer delivery.
+- [ ] Connect Radio Presenter Desk to an authorized shared WRCAN YouTube channel and validate viewer delivery; OBS is the encoder, but YouTube authorization was declined.
