@@ -2,9 +2,14 @@
 - [x] Add a shareable online video classroom for students.
 - [x] Link the new page from the home screen and verify it.
 - [x] Enhance Live Studio with radio, teleprompter, vlogger and producer training desks.
-- [ ] Fix and verify the WRCAN Helper errors and GPS-only Bio-Clock flow.
-- [ ] Add persistent, keyboard-accessible app-wide accessibility preferences and speech tools.
-- [ ] Add clock confirmation vibration and speech where the current attendance screen supports it.
-- [ ] Apply confirmed certificate and profile privacy choices; retain Talent access for all signed-in members.
-- [ ] Resolve and verify the three reported security findings without widening access beyond those choices.
-- [ ] Connect Radio Presenter Desk to an authorized shared WRCAN YouTube channel and validate viewer delivery; OBS is the encoder, but YouTube authorization was declined.
+- [x] Fix and verify the WRCAN Helper errors and GPS-only Bio-Clock flow.
+- [x] Add persistent, keyboard-accessible app-wide accessibility preferences and speech tools.
+- [x] Add clock confirmation vibration and speech where the current attendance screen supports it.
+- [ ] Require a live camera frame and fresh GPS fix for every Bio-Clock entry without retaining facial images.
+- [ ] Add large-media resumable uploads, a local persistent queue, and device-storage indicators.
+- [ ] Add live catering events and per-member HACCP checks linked to Bio-Clock.
+- [ ] Add multilingual spoken training glossary, progress, quizzes, and downloadable completion records.
+- [ ] Add app-wide sync, storage, upload, notification, and low-data status controls.
+- [ ] Apply confirmed profile privacy and Talent visibility choices; certificate recruiter access still needs approval.
+- [ ] Resolve and verify the reported database privacy findings without widening access beyond confirmed choices.
+- [ ] Connect the Radio Presenter Desk to the shared WRCAN YouTube channel; OBS is selected, but authorization was declined.
